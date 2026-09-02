@@ -24,4 +24,4 @@ Sukces: m.in. `text`, `file_name`, `file_type`, `engine` (`format_success_result
 
 ## Autoryzacja
 
-`Authorization: Api-Key <klucz>`
+`Authorization: Api-Key ${user_config.api_key}`

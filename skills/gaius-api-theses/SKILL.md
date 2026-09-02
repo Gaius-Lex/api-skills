@@ -27,4 +27,4 @@ description: Documents theses-analysis (BETA) webhook and polling. Use when inte
 
 ## Autoryzacja
 
-`Authorization: Api-Key <klucz>`
+`Authorization: Api-Key ${user_config.api_key}`

@@ -25,4 +25,4 @@ description: Documents abusivity (BETA) webhook and polling APIs. Use when integ
 
 ## Autoryzacja
 
-`Authorization: Api-Key <klucz>`
+`Authorization: Api-Key ${user_config.api_key}`

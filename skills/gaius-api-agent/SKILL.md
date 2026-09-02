@@ -13,7 +13,7 @@ EchoAPI export may use placeholder keys (`key_0`). Real field names match `Workf
 
 ## Authorization
 
-`Authorization: Api-Key <organization_key>`
+`Authorization: Api-Key ${user_config.api_key}`
 
 For `POST`: `Content-Type: application/json`; `Accept: application/json`.
 
@@ -27,7 +27,7 @@ For `POST`: `Content-Type: application/json`; `Accept: application/json`.
 
 ```bash
 curl -sS -X POST 'https://api.gaius-lex.pl/api/v1/agent' \
-  -H 'Authorization: Api-Key YOUR_ORG_API_KEY' \
+  -H 'Authorization: Api-Key ${user_config.api_key}' \
   -H 'Content-Type: application/json' \
   -d '{
     "endpoint": "https://twoj-serwer.example/agent-callback",
@@ -42,7 +42,7 @@ curl -sS -X POST 'https://api.gaius-lex.pl/api/v1/agent' \
 
 ```bash
 curl -sS -X POST 'https://api.gaius-lex.pl/api/v1/agent/poll' \
-  -H 'Authorization: Api-Key YOUR_ORG_API_KEY' \
+  -H 'Authorization: Api-Key ${user_config.api_key}' \
   -H 'Content-Type: application/json' \
   -d '{
     "messages": [
@@ -55,7 +55,7 @@ curl -sS -X POST 'https://api.gaius-lex.pl/api/v1/agent/poll' \
 
 ```bash
 curl -sS 'https://api.gaius-lex.pl/api/v1/agent/poll/REQUEST_ID' \
-  -H 'Authorization: Api-Key YOUR_ORG_API_KEY'
+  -H 'Authorization: Api-Key ${user_config.api_key}'
 ```
 
 Opcjonalnie: `documents` (kształt jak `GLexIDDocument` / `FileIDDocument` w `workflows/message_management/message_types.py`), `max_tool_calls`, `max_lex_budget_agent`, `permission_mode`, `profile_id`, `source_filters`, `exclude_file_inputs_from_tools` — pola modeli w `legalgpt/gaius/api/views/workflow.py`.

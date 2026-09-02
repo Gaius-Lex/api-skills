@@ -23,7 +23,7 @@ Jeśli wcześniej nie było dokumentów w `external/`, `query-documents` może z
 
 ## Autoryzacja
 
-Sesja **lub** `Authorization: Api-Key <klucz>` + aktywna organizacja (`HasActiveOrganizationApiKey`).
+Sesja **lub** `Authorization: Api-Key ${user_config.api_key}` + aktywna organizacja (`HasActiveOrganizationApiKey`).
 
 Przy **`Api-Key`** dostęp jest **tylko** do plików pod **`//<user>/external/…`** (uploady API). Inne ścieżki → **403**.
 

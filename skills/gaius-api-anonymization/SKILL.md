@@ -22,7 +22,7 @@ Bez `entities` backend woła zewnętrzny anonymizer; `threshold` i `include_lemm
 
 ```bash
 curl -sS -X POST 'https://api.gaius-lex.pl/api/v1/anonymization' \
-  -H 'Authorization: Api-Key YOUR_ORG_API_KEY' \
+  -H 'Authorization: Api-Key ${user_config.api_key}' \
   -H 'Content-Type: application/json' \
   -d '{
     "text": "Maciej mieszka przy ul. Przykładowej 123.",
@@ -35,7 +35,7 @@ Minimalnie wystarczy sam tekst:
 
 ```bash
 curl -sS -X POST 'https://api.gaius-lex.pl/api/v1/anonymization' \
-  -H 'Authorization: Api-Key YOUR_ORG_API_KEY' \
+  -H 'Authorization: Api-Key ${user_config.api_key}' \
   -H 'Content-Type: application/json' \
   -d '{"text":"Maciej mieszka przy ul. Przykładowej 123."}'
 ```
@@ -61,4 +61,4 @@ Gdy podasz `entities`, każdy element musi mieć `sentence` oraz `entities` (lis
 
 ## Autoryzacja
 
-`Authorization: Api-Key <klucz>`
+`Authorization: Api-Key ${user_config.api_key}`

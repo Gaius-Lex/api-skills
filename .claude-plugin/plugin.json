@@ -1,0 +1,19 @@
+{
+  "name": "gaius-lex-api",
+  "description": "Skills for integrating the Gaius-Lex legal API: search, files, agent, OCR, anonymization, KRS, document verification and more.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Gaius-Lex"
+  },
+  "homepage": "https://github.com/Gaius-Lex/api-skills",
+  "keywords": ["gaius-lex", "lawyers", "law", "legal workflows", "legal", "api", "ocr", "krs"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Gaius-Lex API Key",
+      "description": "Organization Api-Key for api.gaius-lex.pl (contact kontakt@gaius-lex.pl to get one)",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

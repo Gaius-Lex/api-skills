@@ -19,7 +19,7 @@ description: Documents creating child API keys via core_api. Use when integratin
 
 ## Zachowanie
 
-- `Authorization: Api-Key <klucz_z_grupą_create_key>`
+- `Authorization: Api-Key ${user_config.api_key}` (klucz musi mieć grupę `create_key`)
 - Nowy klucz dziedziczy organizację z klucza wywołującego
 - Kolizja nazwy → `400`
 - **201:** `{ "key": "<sekret>" }` — zapisz od razu; nie powtarzaj w logach

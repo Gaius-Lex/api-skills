@@ -1,0 +1,13 @@
+{
+  "name": "gaius-lex",
+  "owner": {
+    "name": "Gaius-Lex"
+  },
+  "plugins": [
+    {
+      "name": "gaius-lex-api",
+      "source": "./",
+      "description": "Skills for integrating the Gaius-Lex legal API: search, files, agent, OCR, anonymization, KRS, document verification and more."
+    }
+  ]
+}

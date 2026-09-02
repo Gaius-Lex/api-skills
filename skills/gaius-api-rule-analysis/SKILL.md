@@ -29,4 +29,4 @@ Postęp: `_build_progress_payload` (`progress_percent`, `results`, …)
 
 ## Autoryzacja
 
-`Authorization: Api-Key <klucz>`
+`Authorization: Api-Key ${user_config.api_key}`

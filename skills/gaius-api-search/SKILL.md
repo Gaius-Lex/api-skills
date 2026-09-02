@@ -13,7 +13,7 @@ Schematy EchoAPI mogą używać placeholderów — parametry poniżej odpowiadaj
 
 ## Autoryzacja
 
-- `Authorization: Api-Key <klucz>` **albo** sesja (UI).
+- `Authorization: Api-Key ${user_config.api_key}` **albo** sesja (UI).
 - Dla `search`: brak nagłówka → `401` (chyba że zalogowany użytkownik).
 - **`document-glexid`:** ten sam wzorzec co KRS — sesja **lub** `Api-Key` + aktywna organizacja (`HasActiveOrganizationApiKey`).
 

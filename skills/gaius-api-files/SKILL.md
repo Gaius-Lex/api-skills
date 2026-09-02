@@ -30,7 +30,7 @@ Tylko dokumenty z `VectorizationStatus.is_api=True`. Odpowiedź: `{ "documents":
 
 ## Autoryzacja
 
-`Authorization: Api-Key <klucz>`
+`Authorization: Api-Key ${user_config.api_key}`
 
 ### Use case: w którym pliku jest dana treść (np. nazwa własna, fundacja)?
 
