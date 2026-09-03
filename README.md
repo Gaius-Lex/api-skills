@@ -12,6 +12,8 @@ Ten katalog to **gotowe opisy** poszczególnych obszarów [API Gaius-Lex](https:
 
 ## Claude Code
 
+__Preferowalna forma instalacji__   
+
 Ten katalog to marketplace pluginów Claude Code. Instalacja:
 
 ```
@@ -41,7 +43,15 @@ claude plugin install gaius-lex-api@gaius-lex --config api_key=YOUR_KEY
 npx skills add Gaius-Lex/api-skills --skill gaius-api-search
 ```
 
-Skille leżą w top-level `skills/`, więc oba sposoby instalacji działają na tym samym repo bez duplikacji plików. Klucz Api-Key trzeba wtedy wkleić ręcznie w nagłówkach — `npx skills` nie zna `userConfig`.
+Skille leżą w top-level `skills/`, więc oba sposoby instalacji działają na tym samym repo bez duplikacji plików.
+
+**Api-Key przy `npx skills`:** to narzędzie nie zna `userConfig` (żadnych promptów, flag typu `--env`, configu) — sam kopiuje pliki `SKILL.md`. Klucz trzeba ustawić przez zmienną środowiskową **przed** startem Claude:
+
+```
+export GAIUS_LEX_API_KEY=twoj_klucz
+```
+
+Skille odwołują się do niego jako `$GAIUS_LEX_API_KEY` w nagłówku `Authorization: Api-Key $GAIUS_LEX_API_KEY` — działa to niezależnie od instalatora (zwykła ekspansja zmiennej w shellu przy wywołaniu `curl`), więc to samo repo obsługuje zarówno plugin (`${user_config.api_key}` z promptu), jak i `npx skills` (ręczny `export`).
 
 ## Czego będziesz potrzebować
 
